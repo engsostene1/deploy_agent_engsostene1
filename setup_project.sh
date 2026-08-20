@@ -1,10 +1,12 @@
 #!/bin/bash
 #This is   the script for our student  tracker
-#we set SIGINT signal trap to archive the current project, remove the incomplete directory, and exit safely after the archive is created.
-trap 'zip -r "attendance_tracker_${number}_archive.zip" "attendance_tracker_$number" && rm -rf attendance_tracker_$number; exit' SIGINT
 
 #A reader is asked to enter project number (it is treated as a string)
 read -r -p "Enter your project number: " number
+
+#we set SIGINT signal trap to archive the current project, remove the incomplete directory, and exit safely after the archive is created.
+trap 'zip -r "attendance_tracker_${number}_archive.zip" "attendance_tracker_$number" && rm -rf attendance_tracker_$number; exit' SIGINT
+
 #directory architecture that is creating directories that will contain copied data
 mkdir -p attendance_tracker_$number
 mkdir -p "attendance_tracker_$number/Helpers/"
