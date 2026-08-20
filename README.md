@@ -8,12 +8,30 @@ As a many people create folders manually this bash script will help them to do s
 
 The main purpose of this project is to practice Bash scripting, file management, stream editing, process management, and basic environment validation.
 
+## Requirements
+
+The script is designed to run in a Bash/Linux environment.
+
+The following are required:
+
+* Bash
+* Python 3
+* `zip` utility for the archive feature
+
+The script performs a Python environment check using:
+
+```bash
+python3 --version
+```
+
+If Python 3 is available, the script displays a success message. If it is not available, it displays a warning.
+
 ## Project Structure
 
 The repository contains the setup script, a README.md  and the source files provided for the attendance application:
 
 ```text
-deploy_agent_engsostene/
+deploy_agent_engsostene1/
 ├── setup_project.sh
 ├── attendance_checker.py
 ├── assets.csv
@@ -43,24 +61,6 @@ The four provided application files are therefore used as follows:
 * `config.json` → `Helpers/`
 * `reports.log` → `reports/`
 The `setup_project.sh` script copies these files into the required directory structure when creating a new attendance tracker project.
-
-## Requirements
-
-The script is designed to run in a Bash/Linux environment.
-
-The following are required:
-
-* Bash
-* Python 3
-* `zip` utility for the archive feature
-
-The script performs a Python environment check using:
-
-```bash
-python3 --version
-```
-
-If Python 3 is available, the script displays a success message. If it is not available, it displays a warning.
 
 ## How to Run
 
